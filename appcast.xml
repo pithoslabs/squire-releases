@@ -3,12 +3,12 @@
     <channel>
         <title>Squire</title>
         <item>
-            <title>0.1.38</title>
-            <pubDate>Tue, 27 Oct 2026 00:19:11 +0100</pubDate>
-            <sparkle:version>0.1.38</sparkle:version>
-            <sparkle:shortVersionString>0.1.38</sparkle:shortVersionString>
+            <title>0.1.39</title>
+            <pubDate>Fri, 11 Dec 2026 12:27:01 +0100</pubDate>
+            <sparkle:version>0.1.39</sparkle:version>
+            <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/pithoslabs/squire-releases/releases/download/updates/Squire-0.1.38.zip" length="49931265" type="application/octet-stream" sparkle:edSignature="ujsJLRtSb5VaaxCgEYmnRAwVhljPyofu0IjZXRZlAE4SHXNmv1+H7B0mgFod6t01FDv5pCBp7CEeaqyaurASCg=="/>
+            <enclosure url="https://github.com/pithoslabs/squire-releases/releases/download/updates/Squire-0.1.39.zip" length="50550764" type="application/octet-stream" sparkle:edSignature="/MpMrHEzwX1xaC57DUX0G4UQKnpFHoHyj3VMsSQ7Cxy8FqqTZCy/Cg6vG/HfyMCY2ngFq/mo44cY7Ill2O5TBg=="/>
         </item>
     </channel>
 </rss>
