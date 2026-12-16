@@ -4,11 +4,11 @@
         <title>Squire</title>
         <item>
             <title>0.1.40</title>
-            <pubDate>Tue, 15 Dec 2026 23:21:05 +0100</pubDate>
+            <pubDate>Wed, 16 Dec 2026 15:51:19 +0100</pubDate>
             <sparkle:version>0.1.40</sparkle:version>
             <sparkle:shortVersionString>0.1.40</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/pithoslabs/squire-releases/releases/download/updates/Squire-0.1.40.zip" length="51178659" type="application/octet-stream" sparkle:edSignature="RqjuvDYKarMoMu4WQ0+3Ptqiy+mnBL4ehhx5GIGYL06zEWt3PCQ3v0pBS1up925ATQAnRunaZl/seZ/YjXf3AQ=="/>
+            <enclosure url="https://github.com/pithoslabs/squire-releases/releases/download/updates/Squire-0.1.41.zip" length="51178659" type="application/octet-stream" sparkle:edSignature="RqjuvDYKarMoMu4WQ0+3Ptqiy+mnBL4ehhx5GIGYL06zEWt3PCQ3v0pBS1up925ATQAnRunaZl/seZ/YjXf3AQ=="/>
         </item>
     </channel>
 </rss>
